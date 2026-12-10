@@ -1,7 +1,7 @@
 # NOTE: This module is designed to analyze the sentiment of financial headlines
-# using the FinBERT model. It provides functionality to tag relevant financial
-# instruments based on keywords and to compute a sentiment score along with confidence
-# levels and operational alert status.
+# using PyTorch and the FinBERT model. It provides functionality to tag relevant
+# financial instruments based on keywords and to compute a sentiment score along
+# with confidence levels and operational alert status.
 
 # Take a couple of seconds to load the model and tokenizer on first run.
 # Subsequent runs will be faster.
