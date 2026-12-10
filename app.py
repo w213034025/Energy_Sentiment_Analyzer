@@ -1,8 +1,6 @@
 import streamlit as st
 import pandas as pd
-from engine.validator import validate_payload
-from engine.sentiment_model import analyze_headline
-from engine.market_data import fetch_instrument_market_data
+from engine import validate_payload, analyze_headline, fetch_instrument_market_data
 
 st.set_page_config(page_title="Energy Desk Risk Console", layout="wide")
 st.markdown("### ENERGY COMMODITIES DESK — REAL-TIME RISK CONSOLE")

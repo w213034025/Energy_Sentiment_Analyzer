@@ -1,8 +1,6 @@
 import time
 import pandas as pd
-from engine.validator import validate_payload
-from engine.sentiment_model import analyze_headline
-
+from engine import validate_payload, analyze_headline
 
 def run_evaluation(csv_path: str = "data/sample_energy_wires.csv"):
     print("=" * 95)
