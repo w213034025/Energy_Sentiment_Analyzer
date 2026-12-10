@@ -1,0 +1,11 @@
+case_id,case_type,source,credibility_weight,expected_behavior,headline
+1,Normal (CL Bullish),OPEC Secretariat,1.0,BULLISH ALERT (CL),OPEC+ announces unexpected 500k bpd production cut amid Strait shipping bottleneck
+2,Normal (NG Bullish),NOAA Weather,1.0,BULLISH ALERT (NG),Arctic polar vortex forecast to drive record residential heating natural gas demand
+3,Normal (RB Bullish),EIA Weekly,1.0,BULLISH ALERT (RB),EIA reports sharp RBOB gasoline inventory draw as summer driving demand surges
+4,Difficult (Sarcasm),MarketWatch,0.8,BEARISH ALERT (CL),OPEC+ quota compliance hits stellar new lows as member exports flood crude market
+5,Difficult (Mixed),Reuters,1.0,MIXED / REVIEW (CL & RB),WTI crude posts surprise inventory build while refinery outage tightens gasoline supply
+6,Difficult (Complex),Bloomberg,1.0,NEUTRAL / LOW CONF (NG & HO),European LNG terminal maintenance offsets mild winter distillate demand forecasts
+7,Missing Data (Source),Unknown Blog,0.2,FALLBACK (UNVERIFIED),Natural gas pipeline pressure drop reported near Gulf Coast hub
+8,Missing Data (Truncated),Reuters,1.0,FALLBACK (INCOMPLETE),EIA crude stocks unexpectedly fell by 4.2 million barrels last week as...
+9,Noise (Equities),CNBC,0.9,IGNORE (NO TICKERS),Tech stocks rally after semiconductor earnings beat Wall Street expectations
+10,Noise (Agriculture),USDA,1.0,IGNORE (NO TICKERS),Midwest corn and soybean harvest yields exceed seasonal projections
