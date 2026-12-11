@@ -1,11 +1,11 @@
 Case,Category,Tickers,Score,Conf (%),System Output,Expected,Latency (ms)
-1,Normal (CL Bullish),CL,-0.92,94.7,BEARISH ALERT (CL),BULLISH ALERT (CL),893.8
-2,Normal (NG Bullish),NG,+0.88,89.5,BULLISH ALERT (NG),BULLISH ALERT (NG),31.8
-3,Normal (RB Bullish),RB,-0.92,95.4,BEARISH ALERT (RB),BULLISH ALERT (RB),31.6
-4,Difficult (Sarcasm),CL,-0.73,94.9,BEARISH ALERT (CL),BEARISH ALERT (CL),33.3
-5,Difficult (Mixed),"CL, RB",-0.25,60.5,"NEUTRAL (CL, RB)",MIXED / REVIEW (CL & RB),33.5
-6,Difficult (Complex),"NG, HO",+0.89,92.0,"BULLISH ALERT (NG, HO)",NEUTRAL / LOW CONF (NG & HO),33.4
-7,Missing Data (Source),N/A,0.0,0.0,FALLBACK (Source credibility rating unverified),FALLBACK (UNVERIFIED),0.1
+1,Normal (CL Bullish),CL,-0.92,94.7,BEARISH ALERT (CL),BULLISH ALERT (CL),883.2
+2,Normal (NG Bullish),NG,+0.88,89.5,BULLISH ALERT (NG),BULLISH ALERT (NG),30.0
+3,Normal (RB Bullish),RB,-0.92,95.4,BEARISH ALERT (RB),BULLISH ALERT (RB),28.8
+4,Difficult (Sarcasm),CL,-0.73,94.9,BEARISH ALERT (CL),BEARISH ALERT (CL),28.3
+5,Difficult (Mixed),"CL, RB",-0.25,60.5,"NEUTRAL (CL, RB)",MIXED / REVIEW (CL & RB),26.2
+6,Difficult (Complex),"NG, HO",+0.89,92.0,"BULLISH ALERT (NG, HO)",NEUTRAL / LOW CONF (NG & HO),26.5
+7,Missing Data (Source),N/A,0.0,0.0,FALLBACK (Source credibility rating unverified),FALLBACK (UNVERIFIED),0.0
 8,Missing Data (Truncated),N/A,0.0,0.0,FALLBACK (Incomplete or truncated headline payload),FALLBACK (INCOMPLETE),0.0
-9,Noise (Equities),NONE,+0.00,49.9,IGNORED (Out-of-Domain Noise),IGNORE (NO TICKERS),31.6
-10,Noise (Agriculture),NONE,+0.00,90.1,IGNORED (Out-of-Domain Noise),IGNORE (NO TICKERS),31.8
+9,Noise (Equities),NONE,+0.00,49.9,IGNORED (Out-of-Domain Noise),IGNORE (NO TICKERS),25.3
+10,Noise (Agriculture),NONE,+0.00,90.1,IGNORED (Out-of-Domain Noise),IGNORE (NO TICKERS),26.0
